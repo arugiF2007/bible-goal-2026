@@ -1,0 +1,9 @@
+{
+  "name": "My Bible Goal",
+  "short_name": "Bible Goal",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#111111",
+  "description": "Track Bible chapters and one takeaway from every chapter, from Acts through Revelation."
+}
